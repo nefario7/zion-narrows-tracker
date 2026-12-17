@@ -1,544 +1,544 @@
 {
   "status": "good",
-  "statusReason": "River flow is 73 CFS \u2014 Comfortable wading \u2014 knee-deep in spots",
-  "lastUpdated": "2026-12-17T12:16:30.702093+00:00",
+  "statusReason": "River flow is 64 CFS \u2014 Comfortable wading \u2014 knee-deep in spots",
+  "lastUpdated": "2026-12-17T21:44:22.899046+00:00",
   "river": {
-    "currentCfs": 72.8,
-    "gaugeHeight": 7.59,
+    "currentCfs": 63.5,
+    "gaugeHeight": 7.5,
     "trend": "stable",
     "history": [
       {
-        "timestamp": "2026-12-10T05:20:00.000-07:00",
-        "cfs": 90.4
+        "timestamp": "2026-12-10T14:45:00.000-07:00",
+        "cfs": 83.1
       },
       {
-        "timestamp": "2026-12-10T06:40:00.000-07:00",
-        "cfs": 89.2
+        "timestamp": "2026-12-10T16:05:00.000-07:00",
+        "cfs": 81.9
       },
       {
-        "timestamp": "2026-12-10T08:00:00.000-07:00",
-        "cfs": 87.9
+        "timestamp": "2026-12-10T17:25:00.000-07:00",
+        "cfs": 81.9
       },
       {
-        "timestamp": "2026-12-10T09:20:00.000-07:00",
-        "cfs": 87.9
+        "timestamp": "2026-12-10T18:45:00.000-07:00",
+        "cfs": 83.1
       },
       {
-        "timestamp": "2026-12-10T10:40:00.000-07:00",
+        "timestamp": "2026-12-10T20:05:00.000-07:00",
         "cfs": 85.5
       },
       {
-        "timestamp": "2026-12-10T12:00:00.000-07:00",
-        "cfs": 83.1
-      },
-      {
-        "timestamp": "2026-12-10T13:20:00.000-07:00",
-        "cfs": 84.3
-      },
-      {
-        "timestamp": "2026-12-10T14:40:00.000-07:00",
-        "cfs": 83.1
-      },
-      {
-        "timestamp": "2026-12-10T16:00:00.000-07:00",
-        "cfs": 83.1
-      },
-      {
-        "timestamp": "2026-12-10T17:20:00.000-07:00",
-        "cfs": 81.9
-      },
-      {
-        "timestamp": "2026-12-10T18:40:00.000-07:00",
-        "cfs": 83.1
-      },
-      {
-        "timestamp": "2026-12-10T20:00:00.000-07:00",
-        "cfs": 85.5
-      },
-      {
-        "timestamp": "2026-12-10T21:20:00.000-07:00",
-        "cfs": 90.4
-      },
-      {
-        "timestamp": "2026-12-10T22:40:00.000-07:00",
-        "cfs": 87.9
-      },
-      {
-        "timestamp": "2026-12-11T00:20:00.000-07:00",
-        "cfs": 86.7
-      },
-      {
-        "timestamp": "2026-12-11T01:40:00.000-07:00",
-        "cfs": 86.7
-      },
-      {
-        "timestamp": "2026-12-11T03:00:00.000-07:00",
-        "cfs": 89.2
-      },
-      {
-        "timestamp": "2026-12-11T04:20:00.000-07:00",
-        "cfs": 90.4
-      },
-      {
-        "timestamp": "2026-12-11T05:40:00.000-07:00",
-        "cfs": 90.4
-      },
-      {
-        "timestamp": "2026-12-11T07:00:00.000-07:00",
-        "cfs": 89.2
-      },
-      {
-        "timestamp": "2026-12-11T08:20:00.000-07:00",
-        "cfs": 89.2
-      },
-      {
-        "timestamp": "2026-12-11T09:40:00.000-07:00",
-        "cfs": 87.9
-      },
-      {
-        "timestamp": "2026-12-11T11:00:00.000-07:00",
-        "cfs": 86.7
-      },
-      {
-        "timestamp": "2026-12-11T12:20:00.000-07:00",
-        "cfs": 85.5
-      },
-      {
-        "timestamp": "2026-12-11T13:40:00.000-07:00",
-        "cfs": 84.3
-      },
-      {
-        "timestamp": "2026-12-11T15:00:00.000-07:00",
-        "cfs": 83.1
-      },
-      {
-        "timestamp": "2026-12-11T16:20:00.000-07:00",
-        "cfs": 83.1
-      },
-      {
-        "timestamp": "2026-12-11T17:40:00.000-07:00",
-        "cfs": 81.9
-      },
-      {
-        "timestamp": "2026-12-11T19:00:00.000-07:00",
-        "cfs": 83.1
-      },
-      {
-        "timestamp": "2026-12-11T20:20:00.000-07:00",
-        "cfs": 85.5
-      },
-      {
-        "timestamp": "2026-12-11T21:40:00.000-07:00",
-        "cfs": 87.9
-      },
-      {
-        "timestamp": "2026-12-11T23:00:00.000-07:00",
-        "cfs": 86.7
-      },
-      {
-        "timestamp": "2026-12-12T00:20:00.000-07:00",
-        "cfs": 87.9
-      },
-      {
-        "timestamp": "2026-12-12T01:40:00.000-07:00",
-        "cfs": 87.9
-      },
-      {
-        "timestamp": "2026-12-12T03:00:00.000-07:00",
-        "cfs": 86.7
-      },
-      {
-        "timestamp": "2026-12-12T04:20:00.000-07:00",
-        "cfs": 86.7
-      },
-      {
-        "timestamp": "2026-12-12T05:40:00.000-07:00",
-        "cfs": 86.7
-      },
-      {
-        "timestamp": "2026-12-12T07:00:00.000-07:00",
-        "cfs": 86.7
-      },
-      {
-        "timestamp": "2026-12-12T08:20:00.000-07:00",
-        "cfs": 83.1
-      },
-      {
-        "timestamp": "2026-12-12T09:40:00.000-07:00",
-        "cfs": 81.9
-      },
-      {
-        "timestamp": "2026-12-12T11:00:00.000-07:00",
-        "cfs": 80.7
-      },
-      {
-        "timestamp": "2026-12-12T12:20:00.000-07:00",
-        "cfs": 79.5
-      },
-      {
-        "timestamp": "2026-12-12T13:40:00.000-07:00",
-        "cfs": 78.4
-      },
-      {
-        "timestamp": "2026-12-12T15:00:00.000-07:00",
-        "cfs": 78.4
-      },
-      {
-        "timestamp": "2026-12-12T16:20:00.000-07:00",
-        "cfs": 76.1
-      },
-      {
-        "timestamp": "2026-12-12T17:40:00.000-07:00",
-        "cfs": 75.0
-      },
-      {
-        "timestamp": "2026-12-12T19:00:00.000-07:00",
-        "cfs": 75.0
-      },
-      {
-        "timestamp": "2026-12-12T20:20:00.000-07:00",
-        "cfs": 76.1
-      },
-      {
-        "timestamp": "2026-12-12T21:40:00.000-07:00",
-        "cfs": 80.7
-      },
-      {
-        "timestamp": "2026-12-12T23:00:00.000-07:00",
-        "cfs": 81.9
-      },
-      {
-        "timestamp": "2026-12-13T00:25:00.000-07:00",
-        "cfs": 81.9
-      },
-      {
-        "timestamp": "2026-12-13T01:45:00.000-07:00",
-        "cfs": 83.1
-      },
-      {
-        "timestamp": "2026-12-13T03:05:00.000-07:00",
-        "cfs": 80.7
-      },
-      {
-        "timestamp": "2026-12-13T04:25:00.000-07:00",
-        "cfs": 78.4
-      },
-      {
-        "timestamp": "2026-12-13T05:45:00.000-07:00",
-        "cfs": 75.0
-      },
-      {
-        "timestamp": "2026-12-13T07:05:00.000-07:00",
-        "cfs": 71.7
-      },
-      {
-        "timestamp": "2026-12-13T08:25:00.000-07:00",
-        "cfs": 67.5
-      },
-      {
-        "timestamp": "2026-12-13T09:45:00.000-07:00",
-        "cfs": 63.5
-      },
-      {
-        "timestamp": "2026-12-13T11:05:00.000-07:00",
-        "cfs": 60.6
-      },
-      {
-        "timestamp": "2026-12-13T12:25:00.000-07:00",
-        "cfs": 57.7
-      },
-      {
-        "timestamp": "2026-12-13T13:45:00.000-07:00",
-        "cfs": 55.0
-      },
-      {
-        "timestamp": "2026-12-13T15:05:00.000-07:00",
-        "cfs": 52.4
-      },
-      {
-        "timestamp": "2026-12-13T16:25:00.000-07:00",
-        "cfs": 50.7
-      },
-      {
-        "timestamp": "2026-12-13T17:45:00.000-07:00",
-        "cfs": 49.0
-      },
-      {
-        "timestamp": "2026-12-13T19:05:00.000-07:00",
-        "cfs": 49.0
-      },
-      {
-        "timestamp": "2026-12-13T20:25:00.000-07:00",
-        "cfs": 49.0
-      },
-      {
-        "timestamp": "2026-12-13T21:45:00.000-07:00",
-        "cfs": 49.8
-      },
-      {
-        "timestamp": "2026-12-13T23:05:00.000-07:00",
-        "cfs": 54.1
-      },
-      {
-        "timestamp": "2026-12-14T00:25:00.000-07:00",
-        "cfs": 83.1
-      },
-      {
-        "timestamp": "2026-12-14T01:45:00.000-07:00",
-        "cfs": 81.9
-      },
-      {
-        "timestamp": "2026-12-14T03:05:00.000-07:00",
-        "cfs": 78.4
-      },
-      {
-        "timestamp": "2026-12-14T04:25:00.000-07:00",
-        "cfs": 75.0
-      },
-      {
-        "timestamp": "2026-12-14T05:45:00.000-07:00",
-        "cfs": 72.8
-      },
-      {
-        "timestamp": "2026-12-14T07:05:00.000-07:00",
-        "cfs": 69.6
-      },
-      {
-        "timestamp": "2026-12-14T08:25:00.000-07:00",
-        "cfs": 67.5
-      },
-      {
-        "timestamp": "2026-12-14T09:45:00.000-07:00",
-        "cfs": 64.5
-      },
-      {
-        "timestamp": "2026-12-14T11:05:00.000-07:00",
-        "cfs": 63.5
-      },
-      {
-        "timestamp": "2026-12-14T12:25:00.000-07:00",
-        "cfs": 62.5
-      },
-      {
-        "timestamp": "2026-12-14T13:45:00.000-07:00",
-        "cfs": 62.5
-      },
-      {
-        "timestamp": "2026-12-14T15:05:00.000-07:00",
-        "cfs": 62.5
-      },
-      {
-        "timestamp": "2026-12-14T16:25:00.000-07:00",
-        "cfs": 63.5
-      },
-      {
-        "timestamp": "2026-12-14T17:45:00.000-07:00",
-        "cfs": 67.5
-      },
-      {
-        "timestamp": "2026-12-14T19:05:00.000-07:00",
-        "cfs": 77.3
-      },
-      {
-        "timestamp": "2026-12-14T20:25:00.000-07:00",
+        "timestamp": "2026-12-10T21:25:00.000-07:00",
         "cfs": 91.7
       },
       {
-        "timestamp": "2026-12-14T21:45:00.000-07:00",
-        "cfs": 99.5
+        "timestamp": "2026-12-10T22:45:00.000-07:00",
+        "cfs": 86.7
       },
       {
-        "timestamp": "2026-12-14T23:05:00.000-07:00",
-        "cfs": 96.9
-      },
-      {
-        "timestamp": "2026-12-15T00:25:00.000-07:00",
-        "cfs": 93.0
-      },
-      {
-        "timestamp": "2026-12-15T01:45:00.000-07:00",
+        "timestamp": "2026-12-11T00:25:00.000-07:00",
         "cfs": 87.9
       },
       {
-        "timestamp": "2026-12-15T03:05:00.000-07:00",
+        "timestamp": "2026-12-11T01:45:00.000-07:00",
+        "cfs": 86.7
+      },
+      {
+        "timestamp": "2026-12-11T03:05:00.000-07:00",
+        "cfs": 89.2
+      },
+      {
+        "timestamp": "2026-12-11T04:25:00.000-07:00",
+        "cfs": 90.4
+      },
+      {
+        "timestamp": "2026-12-11T05:45:00.000-07:00",
+        "cfs": 90.4
+      },
+      {
+        "timestamp": "2026-12-11T07:05:00.000-07:00",
+        "cfs": 90.4
+      },
+      {
+        "timestamp": "2026-12-11T08:25:00.000-07:00",
+        "cfs": 89.2
+      },
+      {
+        "timestamp": "2026-12-11T09:45:00.000-07:00",
+        "cfs": 87.9
+      },
+      {
+        "timestamp": "2026-12-11T11:05:00.000-07:00",
+        "cfs": 86.7
+      },
+      {
+        "timestamp": "2026-12-11T12:25:00.000-07:00",
         "cfs": 85.5
       },
       {
-        "timestamp": "2026-12-15T04:25:00.000-07:00",
+        "timestamp": "2026-12-11T13:45:00.000-07:00",
+        "cfs": 85.5
+      },
+      {
+        "timestamp": "2026-12-11T15:05:00.000-07:00",
         "cfs": 83.1
       },
       {
-        "timestamp": "2026-12-15T05:45:00.000-07:00",
+        "timestamp": "2026-12-11T16:25:00.000-07:00",
+        "cfs": 83.1
+      },
+      {
+        "timestamp": "2026-12-11T17:45:00.000-07:00",
+        "cfs": 83.1
+      },
+      {
+        "timestamp": "2026-12-11T19:05:00.000-07:00",
+        "cfs": 83.1
+      },
+      {
+        "timestamp": "2026-12-11T20:25:00.000-07:00",
+        "cfs": 85.5
+      },
+      {
+        "timestamp": "2026-12-11T21:45:00.000-07:00",
+        "cfs": 87.9
+      },
+      {
+        "timestamp": "2026-12-11T23:05:00.000-07:00",
+        "cfs": 86.7
+      },
+      {
+        "timestamp": "2026-12-12T00:25:00.000-07:00",
+        "cfs": 87.9
+      },
+      {
+        "timestamp": "2026-12-12T01:45:00.000-07:00",
+        "cfs": 87.9
+      },
+      {
+        "timestamp": "2026-12-12T03:05:00.000-07:00",
+        "cfs": 86.7
+      },
+      {
+        "timestamp": "2026-12-12T04:25:00.000-07:00",
+        "cfs": 87.9
+      },
+      {
+        "timestamp": "2026-12-12T05:45:00.000-07:00",
+        "cfs": 86.7
+      },
+      {
+        "timestamp": "2026-12-12T07:05:00.000-07:00",
+        "cfs": 86.7
+      },
+      {
+        "timestamp": "2026-12-12T08:25:00.000-07:00",
+        "cfs": 83.1
+      },
+      {
+        "timestamp": "2026-12-12T09:45:00.000-07:00",
         "cfs": 81.9
       },
       {
-        "timestamp": "2026-12-15T07:05:00.000-07:00",
-        "cfs": 79.5
-      },
-      {
-        "timestamp": "2026-12-15T08:25:00.000-07:00",
-        "cfs": 77.3
-      },
-      {
-        "timestamp": "2026-12-15T09:45:00.000-07:00",
-        "cfs": 73.9
-      },
-      {
-        "timestamp": "2026-12-15T11:05:00.000-07:00",
-        "cfs": 73.9
-      },
-      {
-        "timestamp": "2026-12-15T12:25:00.000-07:00",
-        "cfs": 72.8
-      },
-      {
-        "timestamp": "2026-12-15T13:45:00.000-07:00",
-        "cfs": 71.7
-      },
-      {
-        "timestamp": "2026-12-15T15:05:00.000-07:00",
-        "cfs": 69.6
-      },
-      {
-        "timestamp": "2026-12-15T16:25:00.000-07:00",
-        "cfs": 69.6
-      },
-      {
-        "timestamp": "2026-12-15T17:45:00.000-07:00",
-        "cfs": 69.6
-      },
-      {
-        "timestamp": "2026-12-15T19:05:00.000-07:00",
-        "cfs": 70.7
-      },
-      {
-        "timestamp": "2026-12-15T20:25:00.000-07:00",
-        "cfs": 78.4
-      },
-      {
-        "timestamp": "2026-12-15T21:45:00.000-07:00",
-        "cfs": 85.5
-      },
-      {
-        "timestamp": "2026-12-15T23:05:00.000-07:00",
-        "cfs": 83.1
-      },
-      {
-        "timestamp": "2026-12-16T00:25:00.000-07:00",
-        "cfs": 83.1
-      },
-      {
-        "timestamp": "2026-12-16T01:45:00.000-07:00",
+        "timestamp": "2026-12-12T11:05:00.000-07:00",
         "cfs": 80.7
       },
       {
-        "timestamp": "2026-12-16T03:05:00.000-07:00",
+        "timestamp": "2026-12-12T12:25:00.000-07:00",
+        "cfs": 79.5
+      },
+      {
+        "timestamp": "2026-12-12T13:45:00.000-07:00",
         "cfs": 78.4
       },
       {
-        "timestamp": "2026-12-16T04:25:00.000-07:00",
+        "timestamp": "2026-12-12T15:05:00.000-07:00",
         "cfs": 78.4
       },
       {
-        "timestamp": "2026-12-16T05:45:00.000-07:00",
+        "timestamp": "2026-12-12T16:25:00.000-07:00",
+        "cfs": 76.1
+      },
+      {
+        "timestamp": "2026-12-12T17:45:00.000-07:00",
+        "cfs": 75.0
+      },
+      {
+        "timestamp": "2026-12-12T19:05:00.000-07:00",
+        "cfs": 75.0
+      },
+      {
+        "timestamp": "2026-12-12T20:25:00.000-07:00",
+        "cfs": 76.1
+      },
+      {
+        "timestamp": "2026-12-12T21:45:00.000-07:00",
+        "cfs": 79.5
+      },
+      {
+        "timestamp": "2026-12-12T23:05:00.000-07:00",
+        "cfs": 81.9
+      },
+      {
+        "timestamp": "2026-12-13T00:30:00.000-07:00",
+        "cfs": 81.9
+      },
+      {
+        "timestamp": "2026-12-13T01:50:00.000-07:00",
+        "cfs": 83.1
+      },
+      {
+        "timestamp": "2026-12-13T03:10:00.000-07:00",
+        "cfs": 80.7
+      },
+      {
+        "timestamp": "2026-12-13T04:30:00.000-07:00",
+        "cfs": 78.4
+      },
+      {
+        "timestamp": "2026-12-13T05:50:00.000-07:00",
+        "cfs": 75.0
+      },
+      {
+        "timestamp": "2026-12-13T07:10:00.000-07:00",
+        "cfs": 71.7
+      },
+      {
+        "timestamp": "2026-12-13T08:30:00.000-07:00",
+        "cfs": 67.5
+      },
+      {
+        "timestamp": "2026-12-13T09:50:00.000-07:00",
+        "cfs": 64.5
+      },
+      {
+        "timestamp": "2026-12-13T11:10:00.000-07:00",
+        "cfs": 60.6
+      },
+      {
+        "timestamp": "2026-12-13T12:30:00.000-07:00",
+        "cfs": 57.7
+      },
+      {
+        "timestamp": "2026-12-13T13:50:00.000-07:00",
+        "cfs": 54.1
+      },
+      {
+        "timestamp": "2026-12-13T15:10:00.000-07:00",
+        "cfs": 52.4
+      },
+      {
+        "timestamp": "2026-12-13T16:30:00.000-07:00",
+        "cfs": 50.7
+      },
+      {
+        "timestamp": "2026-12-13T17:50:00.000-07:00",
+        "cfs": 49.0
+      },
+      {
+        "timestamp": "2026-12-13T19:10:00.000-07:00",
+        "cfs": 49.0
+      },
+      {
+        "timestamp": "2026-12-13T20:30:00.000-07:00",
+        "cfs": 49.0
+      },
+      {
+        "timestamp": "2026-12-13T21:50:00.000-07:00",
+        "cfs": 50.7
+      },
+      {
+        "timestamp": "2026-12-13T23:10:00.000-07:00",
+        "cfs": 55.0
+      },
+      {
+        "timestamp": "2026-12-14T00:30:00.000-07:00",
+        "cfs": 81.9
+      },
+      {
+        "timestamp": "2026-12-14T01:50:00.000-07:00",
+        "cfs": 81.9
+      },
+      {
+        "timestamp": "2026-12-14T03:10:00.000-07:00",
         "cfs": 77.3
       },
       {
-        "timestamp": "2026-12-16T07:05:00.000-07:00",
+        "timestamp": "2026-12-14T04:30:00.000-07:00",
         "cfs": 75.0
       },
       {
-        "timestamp": "2026-12-16T08:25:00.000-07:00",
-        "cfs": 75.0
+        "timestamp": "2026-12-14T05:50:00.000-07:00",
+        "cfs": 71.7
       },
       {
-        "timestamp": "2026-12-16T09:45:00.000-07:00",
+        "timestamp": "2026-12-14T07:10:00.000-07:00",
+        "cfs": 69.6
+      },
+      {
+        "timestamp": "2026-12-14T08:30:00.000-07:00",
+        "cfs": 66.5
+      },
+      {
+        "timestamp": "2026-12-14T09:50:00.000-07:00",
+        "cfs": 64.5
+      },
+      {
+        "timestamp": "2026-12-14T11:10:00.000-07:00",
+        "cfs": 63.5
+      },
+      {
+        "timestamp": "2026-12-14T12:30:00.000-07:00",
+        "cfs": 62.5
+      },
+      {
+        "timestamp": "2026-12-14T13:50:00.000-07:00",
+        "cfs": 62.5
+      },
+      {
+        "timestamp": "2026-12-14T15:10:00.000-07:00",
+        "cfs": 62.5
+      },
+      {
+        "timestamp": "2026-12-14T16:30:00.000-07:00",
+        "cfs": 63.5
+      },
+      {
+        "timestamp": "2026-12-14T17:50:00.000-07:00",
+        "cfs": 67.5
+      },
+      {
+        "timestamp": "2026-12-14T19:10:00.000-07:00",
+        "cfs": 78.4
+      },
+      {
+        "timestamp": "2026-12-14T20:30:00.000-07:00",
+        "cfs": 91.7
+      },
+      {
+        "timestamp": "2026-12-14T21:50:00.000-07:00",
+        "cfs": 98.2
+      },
+      {
+        "timestamp": "2026-12-14T23:10:00.000-07:00",
+        "cfs": 96.9
+      },
+      {
+        "timestamp": "2026-12-15T00:30:00.000-07:00",
+        "cfs": 91.7
+      },
+      {
+        "timestamp": "2026-12-15T01:50:00.000-07:00",
+        "cfs": 87.9
+      },
+      {
+        "timestamp": "2026-12-15T03:10:00.000-07:00",
+        "cfs": 85.5
+      },
+      {
+        "timestamp": "2026-12-15T04:30:00.000-07:00",
+        "cfs": 83.1
+      },
+      {
+        "timestamp": "2026-12-15T05:50:00.000-07:00",
+        "cfs": 81.9
+      },
+      {
+        "timestamp": "2026-12-15T07:10:00.000-07:00",
+        "cfs": 79.5
+      },
+      {
+        "timestamp": "2026-12-15T08:30:00.000-07:00",
+        "cfs": 77.3
+      },
+      {
+        "timestamp": "2026-12-15T09:50:00.000-07:00",
         "cfs": 73.9
       },
       {
-        "timestamp": "2026-12-16T11:05:00.000-07:00",
+        "timestamp": "2026-12-15T11:10:00.000-07:00",
+        "cfs": 73.9
+      },
+      {
+        "timestamp": "2026-12-15T12:30:00.000-07:00",
+        "cfs": 71.7
+      },
+      {
+        "timestamp": "2026-12-15T13:50:00.000-07:00",
+        "cfs": 70.7
+      },
+      {
+        "timestamp": "2026-12-15T15:10:00.000-07:00",
+        "cfs": 69.6
+      },
+      {
+        "timestamp": "2026-12-15T16:30:00.000-07:00",
+        "cfs": 69.6
+      },
+      {
+        "timestamp": "2026-12-15T17:50:00.000-07:00",
+        "cfs": 69.6
+      },
+      {
+        "timestamp": "2026-12-15T19:10:00.000-07:00",
+        "cfs": 71.7
+      },
+      {
+        "timestamp": "2026-12-15T20:30:00.000-07:00",
+        "cfs": 78.4
+      },
+      {
+        "timestamp": "2026-12-15T21:50:00.000-07:00",
+        "cfs": 86.7
+      },
+      {
+        "timestamp": "2026-12-15T23:10:00.000-07:00",
+        "cfs": 83.1
+      },
+      {
+        "timestamp": "2026-12-16T00:30:00.000-07:00",
+        "cfs": 83.1
+      },
+      {
+        "timestamp": "2026-12-16T01:50:00.000-07:00",
+        "cfs": 80.7
+      },
+      {
+        "timestamp": "2026-12-16T03:10:00.000-07:00",
+        "cfs": 79.5
+      },
+      {
+        "timestamp": "2026-12-16T04:30:00.000-07:00",
+        "cfs": 78.4
+      },
+      {
+        "timestamp": "2026-12-16T05:50:00.000-07:00",
+        "cfs": 77.3
+      },
+      {
+        "timestamp": "2026-12-16T07:10:00.000-07:00",
+        "cfs": 76.1
+      },
+      {
+        "timestamp": "2026-12-16T08:30:00.000-07:00",
+        "cfs": 75.0
+      },
+      {
+        "timestamp": "2026-12-16T09:50:00.000-07:00",
+        "cfs": 73.9
+      },
+      {
+        "timestamp": "2026-12-16T11:10:00.000-07:00",
+        "cfs": 73.9
+      },
+      {
+        "timestamp": "2026-12-16T12:30:00.000-07:00",
         "cfs": 72.8
       },
       {
-        "timestamp": "2026-12-16T12:25:00.000-07:00",
-        "cfs": 72.8
-      },
-      {
-        "timestamp": "2026-12-16T13:45:00.000-07:00",
+        "timestamp": "2026-12-16T13:50:00.000-07:00",
         "cfs": 68.6
       },
       {
-        "timestamp": "2026-12-16T15:05:00.000-07:00",
+        "timestamp": "2026-12-16T15:10:00.000-07:00",
+        "cfs": 67.5
+      },
+      {
+        "timestamp": "2026-12-16T16:30:00.000-07:00",
+        "cfs": 67.5
+      },
+      {
+        "timestamp": "2026-12-16T17:50:00.000-07:00",
+        "cfs": 67.5
+      },
+      {
+        "timestamp": "2026-12-16T19:10:00.000-07:00",
+        "cfs": 67.5
+      },
+      {
+        "timestamp": "2026-12-16T20:30:00.000-07:00",
+        "cfs": 72.8
+      },
+      {
+        "timestamp": "2026-12-16T21:50:00.000-07:00",
+        "cfs": 75.0
+      },
+      {
+        "timestamp": "2026-12-16T23:10:00.000-07:00",
+        "cfs": 75.0
+      },
+      {
+        "timestamp": "2026-12-17T00:30:00.000-07:00",
+        "cfs": 76.1
+      },
+      {
+        "timestamp": "2026-12-17T01:50:00.000-07:00",
+        "cfs": 75.0
+      },
+      {
+        "timestamp": "2026-12-17T03:10:00.000-07:00",
+        "cfs": 75.0
+      },
+      {
+        "timestamp": "2026-12-17T04:30:00.000-07:00",
+        "cfs": 72.8
+      },
+      {
+        "timestamp": "2026-12-17T05:50:00.000-07:00",
+        "cfs": 71.7
+      },
+      {
+        "timestamp": "2026-12-17T07:10:00.000-07:00",
+        "cfs": 70.7
+      },
+      {
+        "timestamp": "2026-12-17T08:30:00.000-07:00",
+        "cfs": 69.6
+      },
+      {
+        "timestamp": "2026-12-17T09:50:00.000-07:00",
         "cfs": 68.6
       },
       {
-        "timestamp": "2026-12-16T16:25:00.000-07:00",
+        "timestamp": "2026-12-17T11:10:00.000-07:00",
         "cfs": 67.5
       },
       {
-        "timestamp": "2026-12-16T17:45:00.000-07:00",
-        "cfs": 67.5
+        "timestamp": "2026-12-17T12:30:00.000-07:00",
+        "cfs": 66.5
       },
       {
-        "timestamp": "2026-12-16T19:05:00.000-07:00",
-        "cfs": 67.5
+        "timestamp": "2026-12-17T13:50:00.000-07:00",
+        "cfs": 64.5
       },
       {
-        "timestamp": "2026-12-16T20:25:00.000-07:00",
-        "cfs": 72.8
-      },
-      {
-        "timestamp": "2026-12-16T21:45:00.000-07:00",
-        "cfs": 73.9
-      },
-      {
-        "timestamp": "2026-12-16T23:05:00.000-07:00",
-        "cfs": 75.0
-      },
-      {
-        "timestamp": "2026-12-17T00:25:00.000-07:00",
-        "cfs": 75.0
-      },
-      {
-        "timestamp": "2026-12-17T01:45:00.000-07:00",
-        "cfs": 75.0
-      },
-      {
-        "timestamp": "2026-12-17T03:05:00.000-07:00",
-        "cfs": 73.9
-      },
-      {
-        "timestamp": "2026-12-17T04:25:00.000-07:00",
-        "cfs": 72.8
-      },
-      {
-        "timestamp": "2026-12-17T04:50:00.000-07:00",
-        "cfs": 72.8
+        "timestamp": "2026-12-17T14:20:00.000-07:00",
+        "cfs": 63.5
       }
     ]
   },
   "weather": {
-    "currentTemp": 28.0,
+    "currentTemp": 43.6,
     "weatherCode": 0,
     "forecast": [
       {
         "date": "2026-12-18",
-        "high": 47.3,
-        "low": 33.6,
+        "high": 47.0,
+        "low": 32.2,
         "precipChance": 0,
         "precipSum": 0.0
       },
       {
         "date": "2026-12-19",
-        "high": 49.5,
-        "low": 33.9,
+        "high": 48.9,
+        "low": 36.5,
         "precipChance": 0,
         "precipSum": 0.0
       },
       {
         "date": "2026-12-20",
-        "high": 48.4,
-        "low": 33.8,
+        "high": 47.8,
+        "low": 33.4,
         "precipChance": 0,
         "precipSum": 0.0
       }
@@ -546,63 +546,63 @@
     "extendedForecast": [
       {
         "date": "2026-12-18",
-        "high": 47.3,
-        "low": 33.6,
+        "high": 47.0,
+        "low": 32.2,
         "precipChance": 0
       },
       {
         "date": "2026-12-19",
-        "high": 49.5,
-        "low": 33.9,
+        "high": 48.9,
+        "low": 36.5,
         "precipChance": 0
       },
       {
         "date": "2026-12-20",
-        "high": 48.4,
-        "low": 33.8,
+        "high": 47.8,
+        "low": 33.4,
         "precipChance": 0
       },
       {
         "date": "2026-12-21",
-        "high": 34.5,
-        "low": 19.4,
-        "precipChance": 57
+        "high": 33.4,
+        "low": 15.8,
+        "precipChance": 73
       },
       {
         "date": "2026-12-22",
-        "high": 20.9,
-        "low": 10.9,
-        "precipChance": 21
+        "high": 19.2,
+        "low": 9.5,
+        "precipChance": 19
       },
       {
         "date": "2026-12-23",
-        "high": 18.9,
-        "low": 7.8,
+        "high": 16.9,
+        "low": 7.5,
         "precipChance": 1
       },
       {
         "date": "2026-12-24",
-        "high": 27.4,
-        "low": 11.0,
+        "high": 26.8,
+        "low": 12.3,
         "precipChance": 0
       },
       {
         "date": "2026-12-25",
-        "high": 37.8,
-        "low": 22.8,
+        "high": 38.9,
+        "low": 21.7,
         "precipChance": 1
       },
       {
         "date": "2026-12-26",
-        "high": 44.2,
-        "low": 29.2,
-        "precipChance": 1
+        "high": 41.1,
+        "low": 27.1,
+        "precipChance": 2
       },
       {
         "date": "2026-12-27",
-        "high": 46.6,
-        "low": 30.2,
-        "precipChance": 1
+        "high": 44.8,
+        "low": 29.5,
+        "precipChance": 2
       }
     ]
   },
@@ -622,10 +622,10 @@
       "date": "Sep 29, 2026"
     },
     {
-      "title": "Large vehicle restrictions on Zion-Mt. Carmel Highway",
-      "description": "Vehicles that exceed length, width, height, or weight limits cannot travel between Canyon Junction and the park's East Entrance. See the current limits on the page linked below.",
-      "category": "Caution",
-      "url": "https://www.nps.gov/zion/planyourvisit/large-vehicles.htm",
+      "title": "Angels Landing Pilot Permit Program",
+      "description": "All hikers need a permit to hike Angels Landing. Learn why you need a permit and how to get one using the link below.",
+      "category": "Information",
+      "url": "https://www.nps.gov/zion/planyourvisit/angels-landing-hiking-permits.htm",
       "date": "Sep 16, 2026"
     },
     {
@@ -636,10 +636,10 @@
       "date": "Sep 16, 2026"
     },
     {
-      "title": "Angels Landing Pilot Permit Program",
-      "description": "All hikers need a permit to hike Angels Landing. Learn why you need a permit and how to get one using the link below.",
-      "category": "Information",
-      "url": "https://www.nps.gov/zion/planyourvisit/angels-landing-hiking-permits.htm",
+      "title": "Large vehicle restrictions on Zion-Mt. Carmel Highway",
+      "description": "Vehicles that exceed length, width, height, or weight limits cannot travel between Canyon Junction and the park's East Entrance. See the current limits on the page linked below.",
+      "category": "Caution",
+      "url": "https://www.nps.gov/zion/planyourvisit/large-vehicles.htm",
       "date": "Sep 16, 2026"
     },
     {
@@ -654,37 +654,42 @@
     "daily": [
       {
         "date": "2026-12-17",
-        "predictedCfs": 72.4,
+        "predictedCfs": 68.8,
         "status": "good"
       },
       {
         "date": "2026-12-18",
-        "predictedCfs": 72.3,
+        "predictedCfs": 67.9,
         "status": "good"
       },
       {
         "date": "2026-12-19",
-        "predictedCfs": 75.2,
+        "predictedCfs": 71.7,
         "status": "good"
       },
       {
         "date": "2026-12-20",
-        "predictedCfs": 79.8,
-        "status": "good"
+        "predictedCfs": 80.5,
+        "status": "fair"
       },
       {
         "date": "2026-12-21",
-        "predictedCfs": 93.1,
+        "predictedCfs": 87.7,
         "status": "fair"
       },
       {
         "date": "2026-12-22",
-        "predictedCfs": 82.3,
-        "status": "fair"
+        "predictedCfs": 75.4,
+        "status": "good"
       },
       {
         "date": "2026-12-23",
-        "predictedCfs": 72.1,
+        "predictedCfs": 69.9,
+        "status": "good"
+      },
+      {
+        "date": "2026-12-24",
+        "predictedCfs": 68.5,
         "status": "good"
       }
     ]
@@ -693,7 +698,7 @@
     {
       "date": "2026-12-17",
       "rating": "good",
-      "predictedCfs": 72.4,
+      "predictedCfs": 68.8,
       "high": null,
       "low": null,
       "precipChance": null
@@ -701,74 +706,74 @@
     {
       "date": "2026-12-18",
       "rating": "good",
-      "predictedCfs": 72.3,
+      "predictedCfs": 67.9,
       "high": 47,
-      "low": 34,
+      "low": 32,
       "precipChance": 0
     },
     {
       "date": "2026-12-19",
       "rating": "good",
-      "predictedCfs": 75.2,
-      "high": 50,
-      "low": 34,
+      "predictedCfs": 71.7,
+      "high": 49,
+      "low": 36,
       "precipChance": 0
     },
     {
       "date": "2026-12-20",
-      "rating": "good",
-      "predictedCfs": 79.8,
+      "rating": "fair",
+      "predictedCfs": 80.5,
       "high": 48,
-      "low": 34,
+      "low": 33,
       "precipChance": 0
     },
     {
       "date": "2026-12-21",
-      "rating": "fair",
-      "predictedCfs": 93.1,
-      "high": 34,
-      "low": 19,
-      "precipChance": 57
+      "rating": "poor",
+      "predictedCfs": 87.7,
+      "high": 33,
+      "low": 16,
+      "precipChance": 73
     },
     {
       "date": "2026-12-22",
-      "rating": "fair",
-      "predictedCfs": 82.3,
-      "high": 21,
-      "low": 11,
-      "precipChance": 21
+      "rating": "good",
+      "predictedCfs": 75.4,
+      "high": 19,
+      "low": 10,
+      "precipChance": 19
     },
     {
       "date": "2026-12-23",
       "rating": "good",
-      "predictedCfs": 72.1,
-      "high": 19,
+      "predictedCfs": 69.9,
+      "high": 17,
       "low": 8,
       "precipChance": 1
     },
     {
       "date": "2026-12-24",
       "rating": "good",
-      "predictedCfs": null,
+      "predictedCfs": 68.5,
       "high": 27,
-      "low": 11,
+      "low": 12,
       "precipChance": 0
     },
     {
       "date": "2026-12-25",
       "rating": "good",
       "predictedCfs": null,
-      "high": 38,
-      "low": 23,
+      "high": 39,
+      "low": 22,
       "precipChance": 1
     },
     {
       "date": "2026-12-26",
       "rating": "good",
       "predictedCfs": null,
-      "high": 44,
-      "low": 29,
-      "precipChance": 1
+      "high": 41,
+      "low": 27,
+      "precipChance": 2
     }
   ],
   "historical": {
@@ -1150,79 +1155,79 @@
   },
   "closureRisk": {
     "summary": {
-      "next10DayMax": 26.0,
+      "next10DayMax": 22.9,
       "label": "Moderate"
     },
     "daily": [
       {
         "date": "2026-12-18",
         "historical": 0.0,
-        "logistic": 64.3,
+        "logistic": 55.0,
         "gbm": 0.3,
-        "ensemble": 19.4
+        "ensemble": 16.6
       },
       {
         "date": "2026-12-19",
         "historical": 0.0,
-        "logistic": 64.3,
+        "logistic": 55.1,
         "gbm": 0.3,
-        "ensemble": 19.4
+        "ensemble": 16.7
       },
       {
         "date": "2026-12-20",
         "historical": 0.0,
-        "logistic": 64.4,
+        "logistic": 55.1,
         "gbm": 0.3,
-        "ensemble": 19.5
+        "ensemble": 16.7
       },
       {
         "date": "2026-12-21",
         "historical": 0.0,
-        "logistic": 64.4,
+        "logistic": 55.2,
         "gbm": 0.4,
-        "ensemble": 19.5
+        "ensemble": 16.8
       },
       {
         "date": "2026-12-22",
         "historical": 0.0,
-        "logistic": 64.5,
+        "logistic": 55.3,
         "gbm": 0.4,
-        "ensemble": 19.5
+        "ensemble": 16.8
       },
       {
         "date": "2026-12-23",
         "historical": 0.0,
-        "logistic": 64.6,
+        "logistic": 55.3,
         "gbm": 0.4,
-        "ensemble": 19.6
+        "ensemble": 16.8
       },
       {
         "date": "2026-12-24",
-        "historical": 12.5,
-        "logistic": 64.6,
+        "historical": 10.9,
+        "logistic": 55.4,
         "gbm": 0.4,
-        "ensemble": 22.1
+        "ensemble": 19.0
       },
       {
         "date": "2026-12-25",
-        "historical": 12.5,
-        "logistic": 64.7,
+        "historical": 10.9,
+        "logistic": 55.4,
         "gbm": 8.2,
-        "ensemble": 26.0
+        "ensemble": 22.9
       },
       {
         "date": "2026-12-26",
         "historical": 0.0,
-        "logistic": 64.7,
+        "logistic": 55.5,
         "gbm": 9.3,
-        "ensemble": 24.1
+        "ensemble": 21.3
       },
       {
         "date": "2026-12-27",
         "historical": 0.0,
-        "logistic": 64.8,
+        "logistic": 55.6,
         "gbm": 0.3,
-        "ensemble": 19.6
+        "ensemble": 16.8
       }
     ]
   },
@@ -1270,6 +1275,11 @@
     {
       "timestamp": "2026-12-17T12:16:30.702446+00:00",
       "peakEnsemble": 26.0,
+      "label": "Moderate"
+    },
+    {
+      "timestamp": "2026-12-17T21:44:22.899429+00:00",
+      "peakEnsemble": 22.9,
       "label": "Moderate"
     }
   ]
