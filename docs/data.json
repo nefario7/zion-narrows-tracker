@@ -1,56 +1,12 @@
 {
-  "status": "fair",
-  "statusReason": "Unable to retrieve river flow data \u2014 check conditions before hiking",
-  "lastUpdated": "2026-12-19T20:50:00.696688+00:00",
+  "status": "good",
+  "statusReason": "River flow is 80 CFS \u2014 Comfortable wading \u2014 knee-deep in spots",
+  "lastUpdated": "2026-12-20T11:32:14.451673+00:00",
   "river": {
-    "currentCfs": null,
-    "gaugeHeight": null,
+    "currentCfs": 79.5,
+    "gaugeHeight": 7.66,
     "trend": "stable",
     "history": [
-      {
-        "timestamp": "2026-12-12T13:50:00.000-07:00",
-        "cfs": 78.4
-      },
-      {
-        "timestamp": "2026-12-12T15:10:00.000-07:00",
-        "cfs": 78.4
-      },
-      {
-        "timestamp": "2026-12-12T16:30:00.000-07:00",
-        "cfs": 75.0
-      },
-      {
-        "timestamp": "2026-12-12T17:50:00.000-07:00",
-        "cfs": 73.9
-      },
-      {
-        "timestamp": "2026-12-12T19:10:00.000-07:00",
-        "cfs": 75.0
-      },
-      {
-        "timestamp": "2026-12-12T20:30:00.000-07:00",
-        "cfs": 77.3
-      },
-      {
-        "timestamp": "2026-12-12T21:50:00.000-07:00",
-        "cfs": 80.7
-      },
-      {
-        "timestamp": "2026-12-12T23:10:00.000-07:00",
-        "cfs": 81.9
-      },
-      {
-        "timestamp": "2026-12-13T00:35:00.000-07:00",
-        "cfs": 83.1
-      },
-      {
-        "timestamp": "2026-12-13T01:55:00.000-07:00",
-        "cfs": 83.1
-      },
-      {
-        "timestamp": "2026-12-13T03:15:00.000-07:00",
-        "cfs": 80.7
-      },
       {
         "timestamp": "2026-12-13T04:35:00.000-07:00",
         "cfs": 77.3
@@ -508,108 +464,145 @@
         "cfs": 77.3
       },
       {
-        "timestamp": "2026-12-19T11:35:00.000-07:00",
+        "timestamp": "2026-12-19T12:35:00.000-07:00",
         "cfs": 77.3
+      },
+      {
+        "timestamp": "2026-12-19T13:55:00.000-07:00",
+        "cfs": 73.9
+      },
+      {
+        "timestamp": "2026-12-19T15:15:00.000-07:00",
+        "cfs": 72.8
+      },
+      {
+        "timestamp": "2026-12-19T16:35:00.000-07:00",
+        "cfs": 72.8
+      },
+      {
+        "timestamp": "2026-12-19T17:55:00.000-07:00",
+        "cfs": 72.8
+      },
+      {
+        "timestamp": "2026-12-19T19:15:00.000-07:00",
+        "cfs": 73.9
+      },
+      {
+        "timestamp": "2026-12-19T20:35:00.000-07:00",
+        "cfs": 77.3
+      },
+      {
+        "timestamp": "2026-12-19T21:55:00.000-07:00",
+        "cfs": 78.4
+      },
+      {
+        "timestamp": "2026-12-19T23:15:00.000-07:00",
+        "cfs": 80.7
+      },
+      {
+        "timestamp": "2026-12-20T00:55:00.000-07:00",
+        "cfs": 80.7
+      },
+      {
+        "timestamp": "2026-12-20T02:15:00.000-07:00",
+        "cfs": 80.7
+      },
+      {
+        "timestamp": "2026-12-20T03:05:00.000-07:00",
+        "cfs": 80.7
       }
     ]
   },
   "weather": {
-    "currentTemp": 49.8,
+    "currentTemp": 35.2,
     "weatherCode": 0,
     "forecast": [
       {
-        "date": "2026-12-20",
-        "high": 51.3,
-        "low": 34.6,
-        "precipChance": 3,
-        "precipSum": 0.0
-      },
-      {
         "date": "2026-12-21",
-        "high": 34.8,
-        "low": 17.6,
-        "precipChance": 83,
-        "precipSum": 4.42
+        "high": 34.4,
+        "low": 19.8,
+        "precipChance": 75,
+        "precipSum": 7.0
       },
       {
         "date": "2026-12-22",
-        "high": 24.1,
-        "low": 15.5,
-        "precipChance": 8,
-        "precipSum": 0.2
+        "high": 23.8,
+        "low": 14.9,
+        "precipChance": 5,
+        "precipSum": 0.1
+      },
+      {
+        "date": "2026-12-23",
+        "high": 21.7,
+        "low": 10.0,
+        "precipChance": 0,
+        "precipSum": 0.0
       }
     ],
     "extendedForecast": [
       {
-        "date": "2026-12-20",
-        "high": 51.3,
-        "low": 34.6,
-        "precipChance": 3
-      },
-      {
         "date": "2026-12-21",
-        "high": 34.8,
-        "low": 17.6,
-        "precipChance": 83
+        "high": 34.4,
+        "low": 19.8,
+        "precipChance": 75
       },
       {
         "date": "2026-12-22",
-        "high": 24.1,
-        "low": 15.5,
-        "precipChance": 8
+        "high": 23.8,
+        "low": 14.9,
+        "precipChance": 5
       },
       {
         "date": "2026-12-23",
-        "high": 23.0,
-        "low": 12.6,
+        "high": 21.7,
+        "low": 10.0,
         "precipChance": 0
       },
       {
         "date": "2026-12-24",
-        "high": 29.4,
-        "low": 16.9,
+        "high": 30.1,
+        "low": 16.4,
         "precipChance": 0
       },
       {
         "date": "2026-12-25",
-        "high": 31.8,
-        "low": 22.8,
-        "precipChance": 1
+        "high": 31.3,
+        "low": 23.5,
+        "precipChance": 0
       },
       {
         "date": "2026-12-26",
-        "high": 39.6,
-        "low": 25.6,
-        "precipChance": 3
+        "high": 39.1,
+        "low": 24.9,
+        "precipChance": 2
       },
       {
         "date": "2026-12-27",
-        "high": 38.0,
-        "low": 27.2,
-        "precipChance": 3
+        "high": 40.9,
+        "low": 28.3,
+        "precipChance": 4
       },
       {
         "date": "2026-12-28",
-        "high": 42.4,
-        "low": 27.1,
-        "precipChance": 9
+        "high": 45.3,
+        "low": 28.8,
+        "precipChance": 2
       },
       {
         "date": "2026-12-29",
-        "high": 42.2,
-        "low": 29.1,
-        "precipChance": 11
+        "high": 40.2,
+        "low": 30.5,
+        "precipChance": 17
+      },
+      {
+        "date": "2026-12-30",
+        "high": 32.2,
+        "low": 26.7,
+        "precipChance": 27
       }
     ]
   },
   "alerts": [
-    {
-      "title": "Zion Scenic Drive Temporarily Closed at Canyon Junction",
-      "description": "Zion Scenic Drive temporarily closed at Canyon Junction. Parking is full. Scenic Drive will open when parking becomes available.",
-      "category": "Park Closure",
-      "url": "",
-      "date": "Dec 19, 2026"
-    },
     {
       "title": "Road to Lava Point and West Rim Trailhead closed",
       "description": "This is a regular, seasonal closure, and we will remove this alert when snow melts. Lava Point Overlook is also closed.",
@@ -649,13 +642,8 @@
   "forecast": {
     "daily": [
       {
-        "date": "2026-12-19",
-        "predictedCfs": 74.0,
-        "status": "good"
-      },
-      {
         "date": "2026-12-20",
-        "predictedCfs": 92.2,
+        "predictedCfs": 92.3,
         "status": "fair"
       },
       {
@@ -692,84 +680,84 @@
   },
   "hikeForecast": [
     {
-      "date": "2026-12-19",
-      "rating": "good",
-      "predictedCfs": 74.0,
+      "date": "2026-12-20",
+      "rating": "fair",
+      "predictedCfs": 92.3,
       "high": null,
       "low": null,
       "precipChance": null
     },
     {
-      "date": "2026-12-20",
-      "rating": "fair",
-      "predictedCfs": 92.2,
-      "high": 51,
-      "low": 35,
-      "precipChance": 3
-    },
-    {
       "date": "2026-12-21",
       "rating": "poor",
       "predictedCfs": 98.7,
-      "high": 35,
-      "low": 18,
-      "precipChance": 83
+      "high": 34,
+      "low": 20,
+      "precipChance": 75
     },
     {
       "date": "2026-12-22",
       "rating": "fair",
       "predictedCfs": 80.5,
       "high": 24,
-      "low": 16,
-      "precipChance": 8
+      "low": 15,
+      "precipChance": 5
     },
     {
       "date": "2026-12-23",
       "rating": "good",
       "predictedCfs": 74.8,
-      "high": 23,
-      "low": 13,
+      "high": 22,
+      "low": 10,
       "precipChance": 0
     },
     {
       "date": "2026-12-24",
       "rating": "good",
       "predictedCfs": 72.4,
-      "high": 29,
-      "low": 17,
+      "high": 30,
+      "low": 16,
       "precipChance": 0
     },
     {
       "date": "2026-12-25",
       "rating": "good",
       "predictedCfs": 70.6,
-      "high": 32,
-      "low": 23,
-      "precipChance": 1
+      "high": 31,
+      "low": 24,
+      "precipChance": 0
     },
     {
       "date": "2026-12-26",
       "rating": "good",
       "predictedCfs": 69.9,
-      "high": 40,
-      "low": 26,
-      "precipChance": 3
+      "high": 39,
+      "low": 25,
+      "precipChance": 2
     },
     {
       "date": "2026-12-27",
       "rating": "good",
       "predictedCfs": null,
-      "high": 38,
-      "low": 27,
-      "precipChance": 3
+      "high": 41,
+      "low": 28,
+      "precipChance": 4
     },
     {
       "date": "2026-12-28",
       "rating": "good",
       "predictedCfs": null,
-      "high": 42,
-      "low": 27,
-      "precipChance": 9
+      "high": 45,
+      "low": 29,
+      "precipChance": 2
+    },
+    {
+      "date": "2026-12-29",
+      "rating": "good",
+      "predictedCfs": null,
+      "high": 40,
+      "low": 30,
+      "precipChance": 17
     }
   ],
   "historical": {
@@ -1071,9 +1059,9 @@
       },
       {
         "monthDay": "12-19",
-        "medianCfs": 59.3,
+        "medianCfs": 59.9,
         "p25Cfs": 44.6,
-        "p75Cfs": 60.1
+        "p75Cfs": 64.6
       },
       {
         "monthDay": "12-20",
@@ -1151,88 +1139,83 @@
   },
   "closureRisk": {
     "summary": {
-      "next10DayMax": 18.0,
+      "next10DayMax": 27.3,
       "label": "Moderate"
     },
     "daily": [
       {
-        "date": "2026-12-20",
-        "historical": 0.0,
-        "logistic": 38.7,
-        "gbm": 0.4,
-        "ensemble": 11.8
-      },
-      {
         "date": "2026-12-21",
         "historical": 0.0,
-        "logistic": 38.8,
-        "gbm": 0.4,
-        "ensemble": 11.8
+        "logistic": 68.6,
+        "gbm": 0.5,
+        "ensemble": 20.8
       },
       {
         "date": "2026-12-22",
         "historical": 0.0,
-        "logistic": 38.8,
-        "gbm": 0.4,
-        "ensemble": 11.8
+        "logistic": 68.6,
+        "gbm": 0.5,
+        "ensemble": 20.8
       },
       {
         "date": "2026-12-23",
         "historical": 0.0,
-        "logistic": 38.9,
-        "gbm": 0.2,
-        "ensemble": 11.8
+        "logistic": 68.7,
+        "gbm": 0.4,
+        "ensemble": 20.8
       },
       {
         "date": "2026-12-24",
-        "historical": 10.0,
-        "logistic": 39.0,
-        "gbm": 0.2,
-        "ensemble": 13.8
+        "historical": 13.2,
+        "logistic": 68.7,
+        "gbm": 0.4,
+        "ensemble": 23.4
       },
       {
         "date": "2026-12-25",
-        "historical": 10.0,
-        "logistic": 39.0,
-        "gbm": 8.7,
-        "ensemble": 18.0
+        "historical": 13.2,
+        "logistic": 68.7,
+        "gbm": 8.1,
+        "ensemble": 27.3
       },
       {
         "date": "2026-12-26",
         "historical": 0.0,
-        "logistic": 39.1,
-        "gbm": 10.3,
-        "ensemble": 16.9
+        "logistic": 68.8,
+        "gbm": 9.5,
+        "ensemble": 25.4
       },
       {
         "date": "2026-12-27",
         "historical": 0.0,
-        "logistic": 39.1,
-        "gbm": 0.2,
-        "ensemble": 11.8
+        "logistic": 68.8,
+        "gbm": 0.3,
+        "ensemble": 20.8
       },
       {
         "date": "2026-12-28",
         "historical": 0.0,
-        "logistic": 39.2,
-        "gbm": 0.2,
-        "ensemble": 11.9
+        "logistic": 68.9,
+        "gbm": 0.3,
+        "ensemble": 20.8
       },
       {
         "date": "2026-12-29",
         "historical": 0.0,
-        "logistic": 39.2,
-        "gbm": 0.4,
-        "ensemble": 12.0
+        "logistic": 68.9,
+        "gbm": 0.3,
+        "ensemble": 20.8
+      },
+      {
+        "date": "2026-12-30",
+        "historical": 0.0,
+        "logistic": 69.0,
+        "gbm": 0.6,
+        "ensemble": 21.0
       }
     ]
   },
   "closureRiskHistory": [
-    {
-      "timestamp": "2026-12-12T21:28:16.783397+00:00",
-      "peakEnsemble": 24.7,
-      "label": "Moderate"
-    },
     {
       "timestamp": "2026-12-13T20:49:02.730845+00:00",
       "peakEnsemble": 17.8,
@@ -1286,6 +1269,11 @@
     {
       "timestamp": "2026-12-19T20:50:00.697093+00:00",
       "peakEnsemble": 18.0,
+      "label": "Moderate"
+    },
+    {
+      "timestamp": "2026-12-20T11:32:14.452136+00:00",
+      "peakEnsemble": 27.3,
       "label": "Moderate"
     }
   ]
