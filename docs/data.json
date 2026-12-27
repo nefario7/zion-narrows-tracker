@@ -1,40 +1,12 @@
 {
   "status": "good",
-  "statusReason": "River flow is 78 CFS \u2014 Comfortable wading \u2014 knee-deep in spots",
-  "lastUpdated": "2026-12-27T12:34:35.137373+00:00",
+  "statusReason": "River flow is 72 CFS \u2014 Comfortable wading \u2014 knee-deep in spots",
+  "lastUpdated": "2026-12-27T21:50:27.998944+00:00",
   "river": {
-    "currentCfs": 78.4,
-    "gaugeHeight": 7.65,
+    "currentCfs": 71.7,
+    "gaugeHeight": 7.58,
     "trend": "stable",
     "history": [
-      {
-        "timestamp": "2026-12-20T05:35:00.000-07:00",
-        "cfs": 80.7
-      },
-      {
-        "timestamp": "2026-12-20T06:55:00.000-07:00",
-        "cfs": 79.5
-      },
-      {
-        "timestamp": "2026-12-20T08:15:00.000-07:00",
-        "cfs": 78.4
-      },
-      {
-        "timestamp": "2026-12-20T09:35:00.000-07:00",
-        "cfs": 78.4
-      },
-      {
-        "timestamp": "2026-12-20T10:55:00.000-07:00",
-        "cfs": 77.3
-      },
-      {
-        "timestamp": "2026-12-20T12:15:00.000-07:00",
-        "cfs": 76.1
-      },
-      {
-        "timestamp": "2026-12-20T13:35:00.000-07:00",
-        "cfs": 75.0
-      },
       {
         "timestamp": "2026-12-20T14:55:00.000-07:00",
         "cfs": 75.0
@@ -508,97 +480,125 @@
         "cfs": 78.4
       },
       {
-        "timestamp": "2026-12-27T04:20:00.000-07:00",
+        "timestamp": "2026-12-27T05:05:00.000-07:00",
         "cfs": 78.4
+      },
+      {
+        "timestamp": "2026-12-27T06:25:00.000-07:00",
+        "cfs": 77.3
+      },
+      {
+        "timestamp": "2026-12-27T07:45:00.000-07:00",
+        "cfs": 76.1
+      },
+      {
+        "timestamp": "2026-12-27T09:05:00.000-07:00",
+        "cfs": 72.8
+      },
+      {
+        "timestamp": "2026-12-27T10:25:00.000-07:00",
+        "cfs": 71.7
+      },
+      {
+        "timestamp": "2026-12-27T11:45:00.000-07:00",
+        "cfs": 70.7
+      },
+      {
+        "timestamp": "2026-12-27T13:05:00.000-07:00",
+        "cfs": 69.6
+      },
+      {
+        "timestamp": "2026-12-27T14:20:00.000-07:00",
+        "cfs": 71.7
       }
     ]
   },
   "weather": {
-    "currentTemp": 27.8,
-    "weatherCode": 3,
+    "currentTemp": 41.3,
+    "weatherCode": 0,
     "forecast": [
       {
         "date": "2026-12-28",
-        "high": 43.2,
-        "low": 28.4,
+        "high": 42.2,
+        "low": 27.4,
         "precipChance": 0,
         "precipSum": 0.0
       },
       {
         "date": "2026-12-29",
-        "high": 35.1,
-        "low": 26.9,
-        "precipChance": 4,
+        "high": 36.2,
+        "low": 25.4,
+        "precipChance": 7,
         "precipSum": 0.0
       },
       {
         "date": "2026-12-30",
-        "high": 32.5,
-        "low": 26.8,
-        "precipChance": 20,
-        "precipSum": 2.9
+        "high": 33.3,
+        "low": 27.9,
+        "precipChance": 32,
+        "precipSum": 0.4
       }
     ],
     "extendedForecast": [
       {
         "date": "2026-12-28",
-        "high": 43.2,
-        "low": 28.4,
+        "high": 42.2,
+        "low": 27.4,
         "precipChance": 0
       },
       {
         "date": "2026-12-29",
-        "high": 35.1,
-        "low": 26.9,
-        "precipChance": 4
+        "high": 36.2,
+        "low": 25.4,
+        "precipChance": 7
       },
       {
         "date": "2026-12-30",
-        "high": 32.5,
-        "low": 26.8,
-        "precipChance": 20
+        "high": 33.3,
+        "low": 27.9,
+        "precipChance": 32
       },
       {
         "date": "2026-12-31",
-        "high": 32.1,
-        "low": 30.1,
-        "precipChance": 35
+        "high": 35.7,
+        "low": 31.0,
+        "precipChance": 33
       },
       {
         "date": "2027-01-01",
-        "high": 34.6,
-        "low": 30.8,
-        "precipChance": 69
+        "high": 38.3,
+        "low": 30.6,
+        "precipChance": 73
       },
       {
         "date": "2027-01-02",
-        "high": 31.0,
-        "low": 20.2,
-        "precipChance": 81
+        "high": 33.4,
+        "low": 19.9,
+        "precipChance": 89
       },
       {
         "date": "2027-01-03",
-        "high": 31.5,
-        "low": 16.8,
-        "precipChance": 13
+        "high": 31.9,
+        "low": 17.9,
+        "precipChance": 11
       },
       {
         "date": "2027-01-04",
-        "high": 32.9,
-        "low": 22.3,
-        "precipChance": 22
+        "high": 34.3,
+        "low": 23.9,
+        "precipChance": 18
       },
       {
         "date": "2027-01-05",
-        "high": 29.9,
-        "low": 22.3,
-        "precipChance": 24
+        "high": 29.7,
+        "low": 21.0,
+        "precipChance": 16
       },
       {
         "date": "2027-01-06",
-        "high": 29.4,
-        "low": 19.7,
-        "precipChance": 8
+        "high": 30.4,
+        "low": 18.7,
+        "precipChance": 5
       }
     ]
   },
@@ -643,38 +643,43 @@
     "daily": [
       {
         "date": "2026-12-27",
-        "predictedCfs": 79.9,
+        "predictedCfs": 60.3,
         "status": "good"
       },
       {
         "date": "2026-12-28",
-        "predictedCfs": 80.9,
-        "status": "fair"
+        "predictedCfs": 56.5,
+        "status": "good"
       },
       {
         "date": "2026-12-29",
-        "predictedCfs": 77.1,
+        "predictedCfs": 52.8,
         "status": "good"
       },
       {
         "date": "2026-12-30",
-        "predictedCfs": 74.3,
+        "predictedCfs": 52.6,
         "status": "good"
       },
       {
         "date": "2026-12-31",
-        "predictedCfs": 134.4,
-        "status": "poor"
+        "predictedCfs": 72.6,
+        "status": "good"
       },
       {
         "date": "2027-01-01",
-        "predictedCfs": 324.5,
+        "predictedCfs": 185.8,
         "status": "closed"
       },
       {
         "date": "2027-01-02",
-        "predictedCfs": 323.0,
+        "predictedCfs": 230.2,
         "status": "closed"
+      },
+      {
+        "date": "2027-01-03",
+        "predictedCfs": 59.5,
+        "status": "good"
       }
     ]
   },
@@ -682,82 +687,82 @@
     {
       "date": "2026-12-27",
       "rating": "good",
-      "predictedCfs": 79.9,
+      "predictedCfs": 60.3,
       "high": null,
       "low": null,
       "precipChance": null
     },
     {
       "date": "2026-12-28",
-      "rating": "fair",
-      "predictedCfs": 80.9,
-      "high": 43,
-      "low": 28,
+      "rating": "good",
+      "predictedCfs": 56.5,
+      "high": 42,
+      "low": 27,
       "precipChance": 0
     },
     {
       "date": "2026-12-29",
       "rating": "good",
-      "predictedCfs": 77.1,
-      "high": 35,
-      "low": 27,
-      "precipChance": 4
+      "predictedCfs": 52.8,
+      "high": 36,
+      "low": 25,
+      "precipChance": 7
     },
     {
       "date": "2026-12-30",
       "rating": "good",
-      "predictedCfs": 74.3,
-      "high": 32,
-      "low": 27,
-      "precipChance": 20
+      "predictedCfs": 52.6,
+      "high": 33,
+      "low": 28,
+      "precipChance": 32
     },
     {
       "date": "2026-12-31",
-      "rating": "poor",
-      "predictedCfs": 134.4,
-      "high": 32,
-      "low": 30,
-      "precipChance": 35
+      "rating": "good",
+      "predictedCfs": 72.6,
+      "high": 36,
+      "low": 31,
+      "precipChance": 33
     },
     {
       "date": "2027-01-01",
       "rating": "closed",
-      "predictedCfs": 324.5,
-      "high": 35,
+      "predictedCfs": 185.8,
+      "high": 38,
       "low": 31,
-      "precipChance": 69
+      "precipChance": 73
     },
     {
       "date": "2027-01-02",
       "rating": "closed",
-      "predictedCfs": 323.0,
-      "high": 31,
+      "predictedCfs": 230.2,
+      "high": 33,
       "low": 20,
-      "precipChance": 81
+      "precipChance": 89
     },
     {
       "date": "2027-01-03",
       "rating": "good",
-      "predictedCfs": null,
+      "predictedCfs": 59.5,
       "high": 32,
-      "low": 17,
-      "precipChance": 13
+      "low": 18,
+      "precipChance": 11
     },
     {
       "date": "2027-01-04",
       "rating": "good",
       "predictedCfs": null,
-      "high": 33,
-      "low": 22,
-      "precipChance": 22
+      "high": 34,
+      "low": 24,
+      "precipChance": 18
     },
     {
       "date": "2027-01-05",
       "rating": "good",
       "predictedCfs": null,
       "high": 30,
-      "low": 22,
-      "precipChance": 24
+      "low": 21,
+      "precipChance": 16
     }
   ],
   "historical": {
@@ -1139,88 +1144,83 @@
   },
   "closureRisk": {
     "summary": {
-      "next10DayMax": 24.1,
+      "next10DayMax": 22.3,
       "label": "Moderate"
     },
     "daily": [
       {
         "date": "2026-12-28",
         "historical": 0.0,
-        "logistic": 56.7,
+        "logistic": 51.6,
         "gbm": 0.3,
-        "ensemble": 17.2
+        "ensemble": 15.6
       },
       {
         "date": "2026-12-29",
         "historical": 0.0,
-        "logistic": 56.8,
+        "logistic": 51.7,
         "gbm": 0.6,
-        "ensemble": 17.3
+        "ensemble": 15.8
       },
       {
         "date": "2026-12-30",
         "historical": 0.0,
-        "logistic": 56.8,
+        "logistic": 51.7,
         "gbm": 0.6,
-        "ensemble": 17.3
+        "ensemble": 15.8
       },
       {
         "date": "2026-12-31",
         "historical": 0.0,
-        "logistic": 56.9,
+        "logistic": 51.7,
         "gbm": 0.4,
-        "ensemble": 17.3
+        "ensemble": 15.7
       },
       {
         "date": "2027-01-01",
-        "historical": 11.3,
-        "logistic": 58.3,
+        "historical": 10.3,
+        "logistic": 53.2,
         "gbm": 4.3,
-        "ensemble": 21.9
+        "ensemble": 20.2
       },
       {
         "date": "2027-01-02",
-        "historical": 11.3,
-        "logistic": 58.4,
+        "historical": 10.3,
+        "logistic": 53.3,
         "gbm": 7.7,
-        "ensemble": 23.6
+        "ensemble": 21.9
       },
       {
         "date": "2027-01-03",
         "historical": 0.0,
-        "logistic": 58.4,
+        "logistic": 53.3,
         "gbm": 0.6,
-        "ensemble": 17.8
+        "ensemble": 16.3
       },
       {
         "date": "2027-01-04",
         "historical": 0.0,
-        "logistic": 58.5,
+        "logistic": 53.4,
         "gbm": 0.6,
-        "ensemble": 17.8
+        "ensemble": 16.3
       },
       {
         "date": "2027-01-05",
-        "historical": 11.3,
-        "logistic": 58.5,
+        "historical": 10.3,
+        "logistic": 53.4,
         "gbm": 8.5,
-        "ensemble": 24.1
+        "ensemble": 22.3
       },
       {
         "date": "2027-01-06",
         "historical": 0.0,
-        "logistic": 58.6,
+        "logistic": 53.5,
         "gbm": 0.9,
-        "ensemble": 18.0
+        "ensemble": 16.5
       }
     ]
   },
   "closureRiskHistory": [
-    {
-      "timestamp": "2026-12-20T21:01:16.647360+00:00",
-      "peakEnsemble": 17.8,
-      "label": "Moderate"
-    },
     {
       "timestamp": "2026-12-21T14:03:14.301564+00:00",
       "peakEnsemble": 27.3,
@@ -1284,6 +1284,11 @@
     {
       "timestamp": "2026-12-27T12:34:35.137820+00:00",
       "peakEnsemble": 24.1,
+      "label": "Moderate"
+    },
+    {
+      "timestamp": "2026-12-27T21:50:27.999295+00:00",
+      "peakEnsemble": 22.3,
       "label": "Moderate"
     }
   ]
